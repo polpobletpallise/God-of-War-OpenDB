@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
+const isProduction = process.env.NODE_ENV === "production"
+
 const nextConfig: NextConfig = {
   /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {
@@ -15,7 +15,7 @@ const nextConfig: NextConfig = {
   // GitHub Pages
   output: "export",
   reactStrictMode: true,
-  basePath: "/God-of-War-OpenDB"
+  basePath: isProduction ? "/God-of-War-OpenDB" : ""
 };
 
 export default nextConfig;
