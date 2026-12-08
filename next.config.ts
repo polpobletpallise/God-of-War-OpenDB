@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // GitHub Pages
+  output: "export",
+  reactStrictMode: true,
+  basePath: "/God-of-War-OpenDB"
 };
 
 export default nextConfig;
